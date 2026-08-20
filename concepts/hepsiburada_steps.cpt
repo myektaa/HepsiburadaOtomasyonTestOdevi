@@ -1,0 +1,30 @@
+# Hepsiburada ana sayfasına git
+* Hepsiburada adresine git
+* Ana sayfanın yüklendiğini doğrula
+
+# Geçerli kullanıcı bilgileri ile giriş yap
+* Sağ üst köşedeki Giriş Yap butonuna tıkla
+* E-posta / Telefon alanına geçerli kullanıcı adını gir
+* Şifre alanına geçerli şifreyi gir
+* Giriş Yap butonuna tıkla
+* Giriş işlemini doğrula
+
+# Arama kutusunda bilgisayar arat ve sonuçları bekle
+* Arama kutusunu seç
+* Arama kutusuna bilgisayar yaz ve arat
+* Arama sonuç sayfasının yüklendiğini ve ürün listesinin görünür olduğunu doğrula
+* Liste/grid view kontrolü
+
+# Arama sonuçlarından 2. satırdaki 1. ürünü seç ve detayına git
+* 2. satırdaki 1. ürünün bağlantısına tıkla
+* Seçilen ürünün detay sayfasına yönlendirildiğini doğrula
+
+# Seçilen ürünü sepete ekle
+* Ürün detay sayfasındaki Sepete Ekle butonuna tıkla
+* Ürün sepete eklendi onay / toast mesajını bekle
+* Açılan pencereyi kapat
+
+# Sepete git ve eklenen ürünün sepette olduğunu doğrula
+* Header bölümündeki Sepetim ikonuna tıkla
+* Sepet sayfasının açıldığını doğrula
+* Eklenen ürünün adının ve detaylarının sepette görünür olduğunu doğrula
