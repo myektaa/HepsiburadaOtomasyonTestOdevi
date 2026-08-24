@@ -1,0 +1,8 @@
+[
+	"C:\\Program Files\\Gauge\\bin\\gauge.exe",
+	"run",
+	"--machine-readable",
+	"--hide-suggestion",
+	"--simple-console",
+	"C:/Users/yekta/Desktop/HepsiburadaOtomasyonTestOdevi-main/specs/HB-TC-01.spec"
+]

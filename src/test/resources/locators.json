@@ -1,0 +1,29 @@
+{
+  "LoginPage": {
+    "myAccountButton": "id=myAccount",
+    "loginButton": "id=login",
+    "emailInput": "id=txtUserName",
+    "passwordInput": "id=txtPassword",
+    "loginSubmitButton": "id=btnLogin"
+  },
+
+  "SearchResultPage": {
+    "searchBoxButton": "id=searchBoxOld",
+    "searchInputButton": "class=searchBarContent-UfviL0lUukyp5yKZTi4k",
+    "gridViewButton": "css=[class*=grid-module_carouselGrid]"
+  },
+
+  "SelectProductPage": {
+    "clickItem": "id=i4"
+  },
+
+  "ProductPage": {
+    "clickAddButton": "css=button[data-test-id=addToCart]",
+    "closeWindowButton": "class=checkoutui-Modal-iHhyy79iR28NvF33vKJb"
+  },
+
+  "CartPage": {
+    "addCartButton": "id=shoppingCart",
+    "verifyCartProduct": "css=div[class=product_name_2Klj3]"
+  }
+}
