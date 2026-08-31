@@ -19,7 +19,9 @@
 
   "ProductPage": {
     "clickAddButton": "css=button[data-test-id=addToCart]",
-    "closeWindowButton": "class=checkoutui-Modal-iHhyy79iR28NvF33vKJb"
+    "closeWindowButton": "class=checkoutui-Modal-iHhyy79iR28NvF33vKJb",
+    "toastMessage": "class=checkoutui-Modal-IAYMPfHUm0giU1ze9D0C",
+    "toastMessageTitle": "class=checkoutui-ProductOnBasketHeader-nOvp_U8bHbLzgKbSUFaz"
   },
 
   "CartPage": {

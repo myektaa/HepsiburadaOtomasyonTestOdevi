@@ -13,11 +13,8 @@ public class Locator {
     static {
         try {
             ObjectMapper mapper = new ObjectMapper();
-
             InputStream inputStream = Locator.class.getClassLoader().getResourceAsStream("locators.json");
-
             locators = mapper.readTree(inputStream);
-
         } catch (Exception e) {
             e.printStackTrace();
         }
